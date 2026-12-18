@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-[#FFFDF8] dark:bg-[#141D12] border border-[#DFD7C2] dark:border-[#2C3A27];
+  }
+
+  .glass-card-hover {
+    @apply transition-colors duration-150 hover:border-lime-600 dark:hover:border-lime-400;
+  }
+
+  .gradient-text {
+    @apply text-lime-700 dark:text-lime-400;
+  }
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(130, 124, 102, 0.35);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(163, 230, 53, 0.22);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(101, 163, 13, 0.6);
+}

@@ -1,0 +1,25 @@
+Computer Networks & Cybersecurity — 5-Unit Syllabus
+
+Unit 1: Physical Layer, Data Link Layer & Framing
+- OSI 7-layer vs TCP/IP 4-layer models, encapsulation, propagation vs transmission delay.
+- Framing: character count, byte stuffing, bit stuffing.
+- Error detection: Parity, Checksum, Cyclic Redundancy Check (CRC).
+- Sliding window ARQ: Stop-and-Wait, Go-Back-N, Selective Repeat.
+- MAC protocols: CSMA/CD (Ethernet) and CSMA/CA (Wi-Fi) with RTS/CTS.
+
+Unit 2: Network Layer, IP Addressing & Routing
+- IPv4 header, TTL, MTU and fragmentation, CIDR, subnetting, longest-prefix match.
+- ARP (IP to MAC), DHCP (Discover, Offer, Request, Acknowledge), NAT/PAT.
+- Routing: Distance Vector (Bellman-Ford, RIP) vs Link State (Dijkstra, OSPF), BGP path-vector.
+
+Unit 3: Transport Layer & Congestion Control
+- UDP (8-byte header, connectionless) vs TCP (3-way handshake SYN/SYN-ACK/ACK, reliable stream).
+- Flow control (rwnd) vs Congestion control (cwnd): Slow Start, AIMD Congestion Avoidance, Fast Retransmit (3 duplicate ACKs), Fast Recovery.
+
+Unit 4: Application Layer Protocols
+- DNS hierarchy, recursive vs iterative resolution, A/AAAA/CNAME/MX/NS records.
+- HTTP/1.1, HTTP/2 multiplexing, HTTP/3 over QUIC, SMTP/IMAP/POP3, SSH.
+
+Unit 5: Network Security & Cryptography
+- CIA triad, symmetric (AES) vs asymmetric (RSA, ECC, Diffie-Hellman), SHA-256, digital signatures.
+- PKI, X.509 certificates, TLS handshake, IPSec, stateful firewalls, IDS/IPS, DoS/MITM/XSS defenses.
